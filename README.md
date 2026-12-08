@@ -1,5 +1,5 @@
 # Kelompok 11 Kelas A
-## Nama Anggota :
+## Nama Anggota:
 1. Amar Rafii Ansariadi- D121241076 - @jerukkk
 2. Muh. Randy Muflih - D121241019 - @randymuflih
 3. Mutiara - D121241040 - @tiaraauy
